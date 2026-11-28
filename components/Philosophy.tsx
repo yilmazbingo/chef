@@ -16,9 +16,10 @@ export default function Philosophy() {
           <em>the details.</em>
         </h2>
         <p className="mt-7 leading-relaxed text-ivory/70">
-          Food should be remembered for how it makes people feel. From the
-          balance of a plate to the rhythm of service, every decision is guided
-          by care, precision and a love of hospitality.
+          Great cooking begins with curiosity. Understanding the science behind
+          flavor, texture, aroma and temperature allows us to transform simple
+          ingredients into extraordinary experiences. Every plate is a balance
+          of precision, creativity and genuine hospitality.
         </p>
         <p className="mt-5 text-ivory/70 leading-relaxed">
           A menu is never simply a list of dishes. It is a conversation between

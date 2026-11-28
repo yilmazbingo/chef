@@ -47,7 +47,7 @@ export default function Experiences() {
               </span>
             </div>
             <h3 className="display text-3xl mt-6">{s.title}</h3>
-            <p className="text-sm leading-relaxed text-ink/65 mt-3">{s.desc}</p>
+            <p className="text-md leading-relaxed text-ink/65 mt-3">{s.desc}</p>
             <a
               href="#inquire"
               className="inline-block mt-5 text-xs tracking-widest uppercase border-b border-gold pb-2"

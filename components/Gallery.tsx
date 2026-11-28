@@ -44,7 +44,7 @@ export default function Gallery() {
           "table",
           "dessert",
           "luxury-bites",
-          "rooftop-dining",
+          "luxury-chicken",
           "food",
           "events",
         ].map((x, i) => (
