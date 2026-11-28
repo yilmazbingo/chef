@@ -26,6 +26,7 @@ export default function Navbar() {
           <a href="#experiences">Experiences</a>
           <a href="#philosophy">Philosophy</a>
           <a href="#gallery">Gallery</a>
+          <a href="/#flavor-lab">Flavor Lab</a>
         </div>
         <a href="#inquire" className="hidden md:block outline-btn">
           Inquire <span>↗</span>

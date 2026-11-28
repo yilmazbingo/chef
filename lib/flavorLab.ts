@@ -1,0 +1,92 @@
+export type LabCategory =
+  | "Chemistry"
+  | "Temperature"
+  | "Aroma"
+  | "Texture"
+  | "Ingredients"
+  | "Technique";
+
+export interface LabArticle {
+  slug: string;
+  title: string;
+  category: LabCategory;
+  categoryLabel: string;
+  description: string;
+  image: string;
+  readTime: string;
+  featured?: boolean;
+}
+
+export const labArticles: LabArticle[] = [
+  {
+    slug: "maillard-reaction",
+    title: "The Maillard Reaction",
+    category: "Chemistry",
+    categoryLabel: "Culinary Chemistry",
+    description:
+      "Discover how browning transforms simple ingredients into complex flavors and aromas.",
+    image: "/images/flavor-lab/maillard.jpg",
+    readTime: "5 min read",
+    featured: true,
+  },
+  {
+    slug: "science-of-herbs",
+    title: "Timing Is Everything",
+    category: "Aroma",
+    categoryLabel: "Flavor & Aroma",
+    description:
+      "Discover how heat, timing and aromatic compounds influence the flavor of culinary herbs.",
+    image: "/images/flavor-lab/herbs.jpg",
+    readTime: "6 min read",
+  },
+  {
+    slug: "art-of-emulsion",
+    title: "The Art of Emulsion",
+    category: "Texture",
+    categoryLabel: "Texture & Structure",
+    description:
+      "Understand how ingredients that naturally separate come together in silky sauces.",
+    image: "/images/flavor-lab/emulsion.jpg",
+    readTime: "6 min read",
+  },
+  {
+    slug: "why-shrimp-turns-rubbery",
+    title: "Why Shrimp Turns Rubbery",
+    category: "Temperature",
+    categoryLabel: "Heat & Temperature",
+    description:
+      "Explore the relationship between heat, proteins and moisture loss.",
+    image: "/images/flavor-lab/shrimp.jpg",
+    readTime: "4 min read",
+  },
+  {
+    slug: "science-of-tender-meat",
+    title: "The Science of Tender Meat",
+    category: "Texture",
+    categoryLabel: "Texture & Structure",
+    description:
+      "How collagen and gelatin influence the texture of slow-cooked meat.",
+    image: "/images/flavor-lab/collagen.jpg",
+    readTime: "7 min read",
+  },
+  {
+    slug: "beyond-the-leaves",
+    title: "Beyond the Leaves",
+    category: "Ingredients",
+    categoryLabel: "Ingredient Science",
+    description:
+      "Discover what hides between leafy vegetables and why preparation matters.",
+    image: "/images/flavor-lab/lettuce.jpg",
+    readTime: "3 min read",
+  },
+];
+
+export const labCategories = [
+  "All",
+  "Chemistry",
+  "Temperature",
+  "Aroma",
+  "Texture",
+  "Ingredients",
+  "Technique",
+] as const;

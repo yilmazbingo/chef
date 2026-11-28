@@ -7,6 +7,7 @@ import InquiryForm from "../components/InquiryForm";
 import Footer from "../components/Footer";
 import RevealAnimations from "../components/RevealAnimations";
 import InstagramSection from "@/components/InstagramSection";
+import FlavorLab from "@/components/FlavorLab";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <Experiences />
       <Philosophy />
       <Gallery />
+      <FlavorLab />
       <InstagramSection />
       <InquiryForm />
       <Footer />
