@@ -45,9 +45,9 @@ export const labArticles: LabArticle[] = [
     category: "Texture",
     categoryLabel: "Texture & Structure",
     description:
-      "Understand how ingredients that naturally separate come together in silky sauces.",
+      "Discover the science behind silky sauces, emulsifiers, and the delicate union of fat and water.",
     image: "/images/flavor-lab/emulsion.jpg",
-    readTime: "6 min read",
+    readTime: "7 min read",
   },
   {
     slug: "why-shrimp-turns-rubbery",
