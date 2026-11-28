@@ -65,9 +65,9 @@ export const labArticles: LabArticle[] = [
     category: "Texture",
     categoryLabel: "Texture & Structure",
     description:
-      "How collagen and gelatin influence the texture of slow-cooked meat.",
+      "Discover how collagen, gelatin, muscle proteins and controlled heat transform tough cuts into tender culinary experiences.",
     image: "/images/flavor-lab/collagen.jpg",
-    readTime: "7 min read",
+    readTime: "8 min read",
   },
   {
     slug: "beyond-the-leaves",
