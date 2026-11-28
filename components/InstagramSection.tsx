@@ -22,7 +22,7 @@ export default function InstagramSection() {
           </div>
 
           <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#A77B35]">
-            Beyond the Plate
+            04 / Beyond the Plate
           </p>
 
           <h2
