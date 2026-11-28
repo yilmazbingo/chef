@@ -55,9 +55,9 @@ export const labArticles: LabArticle[] = [
     category: "Temperature",
     categoryLabel: "Heat & Temperature",
     description:
-      "Explore the relationship between heat, proteins and moisture loss.",
+      "Explore how protein denaturation, muscle contraction and moisture loss determine the delicate texture of seafood.",
     image: "/images/flavor-lab/shrimp.jpg",
-    readTime: "4 min read",
+    readTime: "7 min read",
   },
   {
     slug: "science-of-tender-meat",
