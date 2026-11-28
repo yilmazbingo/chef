@@ -10,7 +10,7 @@ export default function Navbar() {
           <Image
             src="/images/logo.png"
             alt="Xena's Flavor Lab"
-            width={65}
+            width={75}
             height={65}
             className="object-contain"
             priority
@@ -22,7 +22,7 @@ export default function Navbar() {
           </div>
         </a>
 
-        <div className="hidden md:flex gap-9 text-[11px] uppercase tracking-[.19em]">
+        <div className="hidden md:flex gap-9 text-[12px] uppercase tracking-[.19em]">
           <a href="#experiences">Experiences</a>
           <a href="#philosophy">Philosophy</a>
           <a href="#gallery">Gallery</a>
