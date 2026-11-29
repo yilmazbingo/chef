@@ -75,9 +75,9 @@ export const labArticles: LabArticle[] = [
     category: "Ingredients",
     categoryLabel: "Ingredient Science",
     description:
-      "Discover what hides between leafy vegetables and why preparation matters.",
-    image: "/images/flavor-lab/lettuce.jpg",
-    readTime: "3 min read",
+      "Discover what hides between leafy vegetables and explore the science of washing, cellular hydration and professional salad preparation.",
+    image: "/images/flavor-lab/lettuce1.jpg",
+    readTime: "6 min read",
   },
 ];
 
