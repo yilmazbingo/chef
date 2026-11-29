@@ -139,6 +139,16 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/heat-transfer.jpg",
     readTime: "9 min read",
   },
+  {
+    slug: "art-of-deglazing",
+    title: "The Art of Deglazing",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how fond, solubility and reduction transform browned residues into extraordinary sauces.",
+    image: "/images/flavor-lab/deglazing.jpg",
+    readTime: "8 min read",
+  },
 ];
 
 export const labCategories = [
