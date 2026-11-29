@@ -79,6 +79,16 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/lettuce1.jpg",
     readTime: "6 min read",
   },
+  {
+    slug: "beyond-the-smoke-point",
+    title: "Beyond the Smoke Point",
+    category: "Temperature",
+    categoryLabel: "Heat & Temperature",
+    description:
+      "Explore the thermodynamics of cooking, the role of evaporation, and why smoke point alone cannot determine the stability of olive oil.",
+    image: "/images/flavor-lab/olive-oil.jpg",
+    readTime: "10 min read",
+  },
 ];
 
 export const labCategories = [
