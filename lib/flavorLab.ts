@@ -149,6 +149,26 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/deglazing.jpg",
     readTime: "8 min read",
   },
+  {
+    slug: "science-of-seasoning",
+    title: "The Science of Seasoning",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how salt, fat, heat and timing shape the flavor of every dish.",
+    image: "/images/flavor-lab/seasoning.jpg",
+    readTime: "12 min read",
+  },
+  {
+    slug: "art-of-blanching-and-shocking",
+    title: "The Art of Blanching and Shocking",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how controlled heating and rapid cooling shape color, texture and quality.",
+    image: "/images/flavor-lab/blanching.jpg",
+    readTime: "10 min read",
+  },
 ];
 
 export const labCategories = [
