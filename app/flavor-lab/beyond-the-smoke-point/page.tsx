@@ -32,6 +32,7 @@ import {
   MoistureTemperatureDiagram,
   FattyAcidCompositionDiagram,
 } from "@/components/flavor-lab/OliveOilScienceDiagrams";
+import BackToFlavorLabButton from "@/components/flavor-lab/BackToFlavorLabButton";
 
 export const metadata: Metadata = {
   title: "Beyond the Smoke Point | Xena's Flavor Lab",
@@ -1974,15 +1975,7 @@ export default function BeyondTheSmokePointPage() {
             ))}
           </div>
 
-          <div className="mt-14 text-center">
-            <Link
-              href="/flavor-lab"
-              className="inline-flex items-center gap-3 border border-[#A77B35] px-7 py-4 text-xs uppercase tracking-[0.15em] text-[#2B2622] transition-colors hover:bg-[#A77B35] hover:text-white"
-            >
-              <ArrowLeft size={16} />
-              Back to the Flavor Lab
-            </Link>
-          </div>
+          <BackToFlavorLabButton />
         </div>
       </section>
 
