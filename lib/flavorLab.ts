@@ -129,6 +129,16 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/acidity.jpg",
     readTime: "9 min read",
   },
+  {
+    slug: "physics-of-heat-transfer",
+    title: "The Physics of Heat Transfer",
+    category: "Temperature",
+    categoryLabel: "Heat & Temperature",
+    description:
+      "Explore conduction, convection, radiation and the physics behind professional cooking.",
+    image: "/images/flavor-lab/heat-transfer.jpg",
+    readTime: "9 min read",
+  },
 ];
 
 export const labCategories = [
