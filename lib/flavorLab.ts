@@ -119,6 +119,16 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/cheese.jpg",
     readTime: "8 min read",
   },
+  {
+    slug: "science-of-acidity",
+    title: "The Science of Acidity",
+    category: "Chemistry",
+    categoryLabel: "Culinary Chemistry",
+    description:
+      "Explore pH, sourness, flavor balance and the chemical transformations behind culinary acidity.",
+    image: "/images/flavor-lab/acidity.jpg",
+    readTime: "9 min read",
+  },
 ];
 
 export const labCategories = [
