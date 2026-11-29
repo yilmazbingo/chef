@@ -89,6 +89,26 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/olive-oil.jpg",
     readTime: "10 min read",
   },
+  {
+    slug: "physics-of-viscosity",
+    title: "The Physics of Viscosity",
+    category: "Texture",
+    categoryLabel: "Texture & Structure",
+    description:
+      "Discover how droplet size, oil concentration, temperature and rheology shape culinary texture.",
+    image: "/images/flavor-lab/viscosity.jpg",
+    readTime: "8 min read",
+  },
+  {
+    slug: "architecture-of-marbling",
+    title: "The Architecture of Marbling",
+    category: "Ingredients",
+    categoryLabel: "Ingredient Science",
+    description:
+      "Explore intramuscular fat, Wagyu, Kobe beef and the molecular architecture of tenderness and flavor.",
+    image: "/images/flavor-lab/marbling.jpg",
+    readTime: "8 min read",
+  },
 ];
 
 export const labCategories = [

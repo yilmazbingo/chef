@@ -119,7 +119,7 @@ export default function LabJournal() {
             <Link
               key={article.slug}
               href={`/flavor-lab/${article.slug}`}
-              className="group block"
+              className="group flex h-full flex-col"
             >
               {/* Image */}
               <div className="relative aspect-[4/3] overflow-hidden">
@@ -149,7 +149,7 @@ export default function LabJournal() {
               </h3>
 
               {/* Description */}
-              <p className="mt-3 text-sm leading-relaxed text-[#625C54]">
+              <p className="mt-3 text-sm leading-relaxed text-[#625C54] flex-1">
                 {article.description}
               </p>
 
