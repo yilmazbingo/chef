@@ -109,6 +109,16 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/marbling.jpg",
     readTime: "8 min read",
   },
+  {
+    slug: "chemistry-of-cheese",
+    title: "The Chemistry of Cheese",
+    category: "Chemistry",
+    categoryLabel: "Culinary Chemistry",
+    description:
+      "Discover how casein, rennet, acidity and fermentation transform milk into cheese.",
+    image: "/images/flavor-lab/cheese.jpg",
+    readTime: "8 min read",
+  },
 ];
 
 export const labCategories = [
