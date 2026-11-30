@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FlaskConical, ArrowUpRight } from "lucide-react";
 import { serif, script } from "@/lib/fonts";
-
+import LabStatistics from "@/components/flavor-lab/LabStatistics";
 const articles = [
   {
     title: "The Maillard Reaction",
@@ -75,7 +75,7 @@ export default function FlavorLab() {
             experiences.
           </p>
         </div>
-
+        <LabStatistics />
         {/* Article cards */}
         <div className="grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-8">
           {articles.map((article) => (
