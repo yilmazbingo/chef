@@ -40,7 +40,7 @@ export const labArticles: LabArticle[] = [
       "Discover how heat, timing and aromatic compounds influence the flavor of culinary herbs.",
     image: "/images/flavor-lab/herbs.jpg",
     readTime: "6 min read",
-    homepage: false,
+    homepage: true,
   },
   {
     slug: "art-of-emulsion",

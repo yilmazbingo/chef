@@ -93,7 +93,7 @@ export default function FlavorLab() {
               className="text-[#C5A36B]
                 group-hover:text-white"
             />
-            Explore all {labArticles.length} articles
+            Explore the Flavor Lab
             <ArrowUpRight
               size={15}
               className="transition-transform duration-300
