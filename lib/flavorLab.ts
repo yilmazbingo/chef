@@ -15,6 +15,7 @@ export interface LabArticle {
   image: string;
   readTime: string;
   featured?: boolean;
+  homepage?: boolean;
 }
 
 export const labArticles: LabArticle[] = [
@@ -28,6 +29,7 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/maillard.jpg",
     readTime: "5 min read",
     featured: true,
+    homepage: true,
   },
   {
     slug: "science-of-herbs",
@@ -38,6 +40,7 @@ export const labArticles: LabArticle[] = [
       "Discover how heat, timing and aromatic compounds influence the flavor of culinary herbs.",
     image: "/images/flavor-lab/herbs.jpg",
     readTime: "6 min read",
+    homepage: false,
   },
   {
     slug: "art-of-emulsion",
@@ -48,6 +51,7 @@ export const labArticles: LabArticle[] = [
       "Discover the science behind silky sauces, emulsifiers, and the delicate union of fat and water.",
     image: "/images/flavor-lab/emulsion.jpg",
     readTime: "7 min read",
+    homepage: true,
   },
   {
     slug: "why-shrimp-turns-rubbery",
@@ -58,6 +62,7 @@ export const labArticles: LabArticle[] = [
       "Explore how protein denaturation, muscle contraction and moisture loss determine the delicate texture of seafood.",
     image: "/images/flavor-lab/shrimp.jpg",
     readTime: "7 min read",
+    homepage: false,
   },
   {
     slug: "science-of-tender-meat",
@@ -68,6 +73,7 @@ export const labArticles: LabArticle[] = [
       "Discover how collagen, gelatin, muscle proteins and controlled heat transform tough cuts into tender culinary experiences.",
     image: "/images/flavor-lab/collagen.jpg",
     readTime: "8 min read",
+    homepage: false,
   },
   {
     slug: "beyond-the-leaves",
@@ -78,6 +84,7 @@ export const labArticles: LabArticle[] = [
       "Discover what hides between leafy vegetables and explore the science of washing, cellular hydration and professional salad preparation.",
     image: "/images/flavor-lab/lettuce1.jpg",
     readTime: "6 min read",
+    homepage: true,
   },
   {
     slug: "beyond-the-smoke-point",
@@ -88,6 +95,7 @@ export const labArticles: LabArticle[] = [
       "Explore the thermodynamics of cooking, the role of evaporation, and why smoke point alone cannot determine the stability of olive oil.",
     image: "/images/flavor-lab/olive-oil.jpg",
     readTime: "10 min read",
+    homepage: false,
   },
   {
     slug: "physics-of-viscosity",
@@ -98,6 +106,7 @@ export const labArticles: LabArticle[] = [
       "Discover how droplet size, oil concentration, temperature and rheology shape culinary texture.",
     image: "/images/flavor-lab/viscosity.jpg",
     readTime: "8 min read",
+    homepage: false,
   },
   {
     slug: "architecture-of-marbling",
@@ -108,6 +117,7 @@ export const labArticles: LabArticle[] = [
       "Explore intramuscular fat, Wagyu, Kobe beef and the molecular architecture of tenderness and flavor.",
     image: "/images/flavor-lab/marbling.jpg",
     readTime: "8 min read",
+    homepage: false,
   },
   {
     slug: "chemistry-of-cheese",
@@ -118,6 +128,7 @@ export const labArticles: LabArticle[] = [
       "Discover how casein, rennet, acidity and fermentation transform milk into cheese.",
     image: "/images/flavor-lab/cheese.jpg",
     readTime: "8 min read",
+    homepage: false,
   },
   {
     slug: "science-of-acidity",
@@ -128,6 +139,7 @@ export const labArticles: LabArticle[] = [
       "Explore pH, sourness, flavor balance and the chemical transformations behind culinary acidity.",
     image: "/images/flavor-lab/acidity.jpg",
     readTime: "9 min read",
+    homepage: false,
   },
   {
     slug: "physics-of-heat-transfer",
@@ -138,6 +150,7 @@ export const labArticles: LabArticle[] = [
       "Explore conduction, convection, radiation and the physics behind professional cooking.",
     image: "/images/flavor-lab/heat-transfer.jpg",
     readTime: "9 min read",
+    homepage: true,
   },
   {
     slug: "art-of-deglazing",
@@ -148,6 +161,7 @@ export const labArticles: LabArticle[] = [
       "Discover how fond, solubility and reduction transform browned residues into extraordinary sauces.",
     image: "/images/flavor-lab/deglazing.jpg",
     readTime: "8 min read",
+    homepage: false,
   },
   {
     slug: "science-of-seasoning",
@@ -158,6 +172,7 @@ export const labArticles: LabArticle[] = [
       "Discover how salt, fat, heat and timing shape the flavor of every dish.",
     image: "/images/flavor-lab/seasoning.jpg",
     readTime: "12 min read",
+    homepage: true,
   },
   {
     slug: "art-of-blanching-and-shocking",
@@ -168,6 +183,7 @@ export const labArticles: LabArticle[] = [
       "Discover how controlled heating and rapid cooling shape color, texture and quality.",
     image: "/images/flavor-lab/blanching.jpg",
     readTime: "10 min read",
+    homepage: false,
   },
   {
     slug: "art-of-layering-flavor",
@@ -178,6 +194,7 @@ export const labArticles: LabArticle[] = [
       "Discover how sequencing, heat, fat and finishing transform ingredients into a cohesive dish.",
     image: "/images/flavor-lab/layering-flavor.jpg",
     readTime: "11 min read",
+    homepage: false,
   },
   {
     slug: "science-of-sous-vide",
@@ -188,6 +205,7 @@ export const labArticles: LabArticle[] = [
       "Discover how controlled temperature and time transform texture, moisture and flavor.",
     image: "/images/flavor-lab/sous-vide.jpg",
     readTime: "12 min read",
+    homepage: false,
   },
 ];
 
