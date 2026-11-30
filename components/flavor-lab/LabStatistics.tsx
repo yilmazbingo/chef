@@ -36,8 +36,9 @@ export default function LabStatistics() {
           >
             <span
               className={`${serif.className}
-                text-3xl font-light leading-none
-                text-[#C5A36B] md:text-5xl`}
+              text-3xl font-light leading-none
+              lining-nums tabular-nums
+              text-[#C5A36B] md:text-5xl`}
             >
               {stat.value}
             </span>

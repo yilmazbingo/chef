@@ -44,7 +44,13 @@ export default function Navbar() {
           className="md:hidden bg-ink p-8 flex flex-col gap-6 text-ivory"
           onClick={() => setMenu(false)}
         >
-          {["Experiences", "Philosophy", "Gallery", "Inquire"].map((x) => (
+          {[
+            "Experiences",
+            "Philosophy",
+            "Gallery",
+            "Inquire",
+            "Flavor-lab",
+          ].map((x) => (
             <a key={x} href={"#" + x.toLowerCase()}>
               {x}
             </a>
