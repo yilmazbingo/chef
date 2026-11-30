@@ -169,6 +169,26 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/blanching.jpg",
     readTime: "10 min read",
   },
+  {
+    slug: "art-of-layering-flavor",
+    title: "The Art of Layering Flavor",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how sequencing, heat, fat and finishing transform ingredients into a cohesive dish.",
+    image: "/images/flavor-lab/layering-flavor.jpg",
+    readTime: "11 min read",
+  },
+  {
+    slug: "science-of-sous-vide",
+    title: "The Science of Sous Vide",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how controlled temperature and time transform texture, moisture and flavor.",
+    image: "/images/flavor-lab/sous-vide.jpg",
+    readTime: "12 min read",
+  },
 ];
 
 export const labCategories = [
