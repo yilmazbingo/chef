@@ -34,7 +34,7 @@ export const labArticles: LabArticle[] = [
       "Discover how browning transforms simple ingredients into complex flavors and aromas.",
     image: "/images/flavor-lab/maillard.jpg",
     readTime: "5 min read",
-    homepage: true,
+    homepage: false,
     featuredContent: {
       number: "001",
       headline: "The chemistry of",
