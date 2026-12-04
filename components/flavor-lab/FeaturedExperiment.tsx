@@ -10,6 +10,8 @@ export default function FeaturedExperiment() {
 
   if (!article) return null;
 
+  const featured = article.featuredContent;
+
   return (
     <section className="bg-[#181916]">
       <div className="grid items-stretch lg:grid-cols-2">
@@ -28,20 +30,22 @@ export default function FeaturedExperiment() {
         <div className="flex items-center px-8 py-20 md:px-16 lg:px-24">
           <div className="max-w-xl">
             <p className="mb-6 text-xs uppercase tracking-[0.25em] text-[#C5A36B]">
-              Featured Experiment / 001
+              Featured Experiment
+              {featured?.number && ` / ${featured.number}`}
             </p>
 
             <h2
               className={`${serif.className} text-5xl font-medium leading-tight text-[#F4EFE5] md:text-6xl`}
             >
-              The chemistry of
-              <span className="block italic">a perfect sear.</span>
+              {featured?.headline ?? article.title}
+
+              {featured?.subtitle && (
+                <span className="block italic">{featured.subtitle}</span>
+              )}
             </h2>
 
             <p className="mt-7 text-base leading-relaxed text-[#BEBAB1]">
-              Why does a beautifully browned steak develop such complex flavors?
-              Explore the chemical reactions that transform heat into aroma,
-              color and taste.
+              {featured?.description ?? article.description}
             </p>
 
             <div className="my-8 h-px bg-[#C5A36B]/20" />

@@ -16,6 +16,12 @@ export interface LabArticle {
   readTime: string;
   featured?: boolean;
   homepage?: boolean;
+  featuredContent?: {
+    number: string;
+    headline: string;
+    subtitle: string;
+    description: string;
+  };
 }
 
 export const labArticles: LabArticle[] = [
@@ -28,8 +34,14 @@ export const labArticles: LabArticle[] = [
       "Discover how browning transforms simple ingredients into complex flavors and aromas.",
     image: "/images/flavor-lab/maillard.jpg",
     readTime: "5 min read",
-    featured: true,
     homepage: true,
+    featuredContent: {
+      number: "001",
+      headline: "The chemistry of",
+      subtitle: "a perfect sear.",
+      description:
+        "Why does a beautifully browned steak develop such complex flavors? Explore the chemical reactions that transform heat into aroma, color and taste.",
+    },
   },
   {
     slug: "science-of-herbs",
@@ -206,6 +218,25 @@ export const labArticles: LabArticle[] = [
     image: "/images/flavor-lab/sous-vide.jpg",
     readTime: "12 min read",
     homepage: false,
+  },
+  {
+    slug: "chemistry-of-wasabi",
+    title: "The Chemistry of Wasabi",
+    category: "Ingredients",
+    categoryLabel: "Ingredient Science",
+    description:
+      "Discover the truth behind imitation wasabi, enzymatic reactions, volatile compounds and the science of pungency.",
+    image: "/images/flavor-lab/wasabi.jpg",
+    readTime: "9 min read",
+    homepage: true,
+    featured: true,
+    featuredContent: {
+      number: "018",
+      headline: "The chemistry behind",
+      subtitle: "the green illusion.",
+      description:
+        "Have you ever tasted real wasabi? Discover how enzymatic reactions, volatile molecules and sensory receptors create one of the most fascinating sensations in gastronomy.",
+    },
   },
 ];
 
