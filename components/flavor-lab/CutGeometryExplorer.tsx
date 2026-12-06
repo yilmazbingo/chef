@@ -1,0 +1,7 @@
+"use client";
+import { useState } from "react";
+export default function CutGeometryExplorer(){
+ const [size,setSize]=useState(2); const [n,setN]=useState(2);
+ const original=6*size*size; const area=original*n;
+ return <div className="my-8 border border-[#A77B35]/30 p-6"><h3 className="text-2xl text-[#2B2622]">Surface Area Explorer</h3><p className="text-sm">Divide a cube into equal smaller cubes. All faces are assumed exposed.</p><label className="mt-5 block">Original side: {size.toFixed(1)} cm<input className="block w-full accent-[#A77B35]" type="range" min={1} max={5} step={0.1} value={size} onChange={e=>setSize(Number(e.target.value))}/></label><label className="mt-5 block">Divisions per side: {n}<input className="block w-full accent-[#A77B35]" type="range" min={1} max={6} step={1} value={n} onChange={e=>setN(Number(e.target.value))}/></label><div className="mt-6 grid grid-cols-2 gap-4 text-sm">{[["Pieces",n**3],["Total volume (cm³)",size**3],["Original area (cm²)",original],["New area (cm²)",area],["New A/V (cm⁻¹)",6*n/size],["Relative diffusion time",1/n**2]].map(([label,value])=><div key={label} className="border-t border-[#A77B35]/30 pt-3"><p>{label}</p><strong className="text-2xl text-[#A77B35]">{Number(value).toFixed(2)}</strong></div>)}</div><p className="mt-5 text-xs">Idealized geometry and diffusion scaling, not measured carrot cooking times.</p></div>
+}

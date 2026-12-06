@@ -238,6 +238,27 @@ export const labArticles: LabArticle[] = [
         "Have you ever tasted real wasabi? Discover how enzymatic reactions, volatile molecules and sensory receptors create one of the most fascinating sensations in gastronomy.",
     },
   },
+
+  {
+    slug: "science-of-knife-cuts",
+    title: "The Science of Knife Cuts",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Explore how geometry influences heat transfer, browning, texture and flavor.",
+    image: "/images/flavor-lab/knife-cuts.jpg",
+    readTime: "10 min read",
+    homepage: true,
+    featured: false,
+
+    featuredContent: {
+      number: "019",
+      headline: "The science of",
+      subtitle: "cutting for flavor.",
+      description:
+        "Can the shape of a carrot change its flavor? Discover the physics and chemistry behind the chef's knife.",
+    },
+  },
 ];
 
 export const labCategories = [
