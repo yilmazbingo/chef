@@ -240,6 +240,27 @@ export const labArticles: LabArticle[] = [
   },
 
   {
+    slug: "science-of-salting-eggplant",
+    title: "Do We Still Need to Salt Eggplant?",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Discover how osmosis, cellular structure, and moisture influence eggplant's bitterness, texture, oil absorption, and browning.",
+    image: "/images/flavor-lab/salting-eggplant.jpg",
+    readTime: "6 min read",
+    homepage: true,
+    featured: false,
+
+    featuredContent: {
+      number: "020",
+      headline: "Beyond bitterness.",
+      subtitle: "The science of salting eggplant.",
+      description:
+        "For generations, chefs have salted eggplant before cooking. Discover why this traditional technique is now more about controlling moisture and texture than removing bitterness.",
+    },
+  },
+
+  {
     slug: "science-of-knife-cuts",
     title: "The Science of Knife Cuts",
     category: "Technique",
