@@ -240,6 +240,26 @@ export const labArticles: LabArticle[] = [
   },
 
   {
+    slug: "science-of-knife-cuts",
+    title: "The Science of Knife Cuts",
+    category: "Technique",
+    categoryLabel: "The Chef's Technique",
+    description:
+      "Explore how geometry influences heat transfer, browning, texture and flavor.",
+    image: "/images/flavor-lab/knife-cuts.jpg",
+    readTime: "10 min read",
+    homepage: true,
+    featured: false,
+
+    featuredContent: {
+      number: "019",
+      headline: "The science of",
+      subtitle: "cutting for flavor.",
+      description:
+        "Can the shape of a carrot change its flavor? Discover the physics and chemistry behind the chef's knife.",
+    },
+  },
+  {
     slug: "science-of-salting-eggplant",
     title: "Do We Still Need to Salt Eggplant?",
     category: "Technique",
@@ -261,23 +281,23 @@ export const labArticles: LabArticle[] = [
   },
 
   {
-    slug: "science-of-knife-cuts",
-    title: "The Science of Knife Cuts",
+    slug: "science-of-liaison",
+    title: "The Science of Liaison",
     category: "Technique",
     categoryLabel: "The Chef's Technique",
     description:
-      "Explore how geometry influences heat transfer, browning, texture and flavor.",
-    image: "/images/flavor-lab/knife-cuts.jpg",
-    readTime: "10 min read",
+      "Explore how proteins, starches, fats and temperature transform separate ingredients into cohesive, silky and structured culinary preparations.",
+    image: "/images/flavor-lab/liaison.jpg",
+    readTime: "12 min read",
     homepage: true,
     featured: false,
 
     featuredContent: {
-      number: "019",
+      number: "021",
       headline: "The science of",
-      subtitle: "cutting for flavor.",
+      subtitle: "binding ingredients.",
       description:
-        "Can the shape of a carrot change its flavor? Discover the physics and chemistry behind the chef's knife.",
+        "From classical French liaison to Turkish terbiye, discover how chefs manipulate proteins, starches and temperature to create structure, stability and texture.",
     },
   },
 ];
